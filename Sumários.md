@@ -21,7 +21,7 @@
 
 ---
 
-# Enquadramento da UC de IPW. Linguagem JavaScript 18/9/2024
+# Enquadramento da UC de IPW. Linguagem JavaScript - 18/9/2024
 
 - World Wide Web (WWW)
   - História
