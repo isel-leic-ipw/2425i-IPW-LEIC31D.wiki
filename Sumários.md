@@ -140,6 +140,15 @@ prototype chain
   - npm CLI
     - `npm init` -y - Cria um ficheiro package.json
     - `npm install mocha chai --save-dev` - instala `mocha` e `chai` como dependência de desenvolvimento.
+
+- ECMAScript Modules
+   - "type": "module" no ficheiro package.json
+
+- Testes unitários com a framework Mocha
+  - Executar testes
+     - "scripts": { "test": "mocha"} no ficheiro package.json
+     - npm run test
+
 ---
 
 - **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
