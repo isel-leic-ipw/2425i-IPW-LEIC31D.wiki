@@ -72,13 +72,13 @@ Develop a web application that provides a web API that follows current principal
 
 
 - Manage favorite teams groups
- - Create group providing its name and description
- - Edit group by changing its name and description
- - List all groups
- - Delete a group
- - Get the details of a group, with its name and description and the list of its teams with Team and Stadium names, league name and Season.
- - Add a team, in a given league and season for a group (with this operation, the teamId, leagueId and season must be storedcached in the local data)
- - Remove a team from a group
+  - Create group providing its name and description
+  - Edit group by changing its name and description
+  - List all groups
+  - Delete a group
+  - Get the details of a group, with its name and description and the list of its teams with Team and Stadium names, league name and Season.
+  - Add a team, in a given league and season for a group (with this operation, the teamId, leagueId and season must be storedcached in the local data)
+  - Remove a team from a group
 - Create new user, given its username
  For all group operations, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string, obtained from the `crypto.randomUUID()` method.
 
