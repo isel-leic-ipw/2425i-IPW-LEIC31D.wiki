@@ -31,7 +31,7 @@ The delivery method is done through Github Classroom, using the invitation links
 - Group 1 for class LEIRT51D from PI course `LEIRT2425i-PI51D-G01`.
 
 
-The registration in the assignment should be done through the following Github Classroom
+The registration in the assignment should be done through the following[ Github Classroom](https://classroom.github.com/a/cEnDl0bH)
 
 
 The assignment should be delivered in this repository, by creating a tag called `FOCCACIA-P1`. If you need to make some changes to the delivery, just create another tag named `FOCCACIA-P1.1`, `FOCCACIA-P1.1`, etc.
@@ -40,7 +40,7 @@ The assignment should be delivered in this repository, by creating a tag called 
 # Introduction
 
 
-The practical component evaluation for this course will be carried out based on the FOCCACIA (FOotball Complete Clubs Api and Chelas Internat Application), to be developed throughout the semester. This application provides access, through a web interface (hypermedia), using the information provided by the [API Football](https://www.api-football.com/).
+The practical component evaluation for this course will be carried out based on the FOCCACIA (FOotball Complete Clubs Api and Chelas Internet Application), to be developed throughout the semester. This application provides access, through a web interface (hypermedia), using the information provided by the [API Football](https://www.api-football.com/).
 To access this API, each student must request the API key that identifies the student application's requests. That key must be included in the header `x-apisports-key` of each HTTP request. The description of the necessary steps to create the token are described [here](https://www.api-football.com/documentation-v3#section/Introduction). Note that this is a free API, and therefore it has [rate limits](https://www.api-football.com/pricing) for your requests. Be sure you understand and comply to these limits.
 
 
@@ -77,7 +77,7 @@ Develop a web application that provides a web API that follows current principal
   - List all groups
   - Delete a group
   - Get the details of a group, with its name and description and the list of its teams with Team and Stadium names, league name and Season.
-  - Add a team, in a given league and season for a group (with this operation, the teamId, leagueId and season must be storedcached in the local data)
+  - Add a team, in a given league and season for a group (with this operation, the teamId, leagueId and season must be stored in the local data)
   - Remove a team from a group
 - Create new user, given its username
  For all group operations, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string, obtained from the `crypto.randomUUID()` method.
@@ -138,7 +138,7 @@ The server application development methodology must be as follows and in this or
  
 - For each route implemented, use REST Client to verify the correct functioning of that route.
 - Only move on to implementing the next route when the previous one is fully implemented and tested.
-- For each route, create a request in the REST Client filePostman collection that validates it.
+- For each route, create a request in the REST Client file that validates it.
 - In this phase of the implementation of the module <code>foccacia-web-api.mjs</code> **use local data (*mock- of <code>foccacia-services.mjs</code>)**, that is, testing must be performed without access to the API Football or memory storage.
  5. Implement application services in `foccacia-services.mjs` module.
 
@@ -152,5 +152,6 @@ The server application development methodology must be as follows and in this or
 
 - <code>`fapi-teams-data.mjs`</code> - access to the API Football.
 - <code>`foccacia-data-mem.mjs`</code> - access groups data.
+
 
 
