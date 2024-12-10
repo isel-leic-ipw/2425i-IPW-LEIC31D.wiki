@@ -1,4 +1,4 @@
-# Apresentação - 11/9/2024
+# Apresentação 
 
 - Apresentação da disciplina Introdução à Programação na Web - IPW
 - Modo de funcionamento da UC
@@ -15,13 +15,13 @@
 
 ---
 
-# Git, GitHub - 13/9/2024
+# Git, GitHub 
 
 - Comandos - init, status, add, commit, push, pull 
 
 ---
 
-# Enquadramento da UC de IPW. Linguagem JavaScript - 18/9/2024
+# Enquadramento da UC de IPW. Linguagem JavaScript 
 
 - World Wide Web (WWW)
   - História
@@ -94,7 +94,7 @@
 
 ---
 
-# Linguagem JavaScript: Funções Continuação - 20/9/2024
+# Linguagem JavaScript: Funções Continuação
 
 - Higher-Order Functions
 
@@ -128,7 +128,7 @@ prototype chain
 - [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 
-# Node.js: Introdução - 25/9/2024
+# Node.js: Introdução 
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
@@ -188,7 +188,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - [Chai](https://www.chaijs.com)
  - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
 
-# URIs e Protocolo HTTP - 27/9/2024
+# URIs e Protocolo HTTP
 
 - URI (Uniform Resource Identifier) - Identificador único de um recurso
   - URN (Uniform Resource Name) - Identifica o recurso por nome
@@ -229,9 +229,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Pedidos HTTP GET usando Promises 
 
 
-# Aula prática - 4/10/2024
+# Aula prática  
 
-# Aula prática - 11/10/2024
+# Aula prática 
 
 
 # World Wide Web, URIs, Protocolo HTTP (Continuação) - 16/10/2024
@@ -331,7 +331,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
-# ElasticSearch Web API - 18/10/2024
+# ElasticSearch Web API 
 
 - ElasticSearch - _schema-free_ + RESTful + NoSQL
 - ElasticSearch - Armazena e indexa documentos JSON via HTTP
@@ -361,7 +361,220 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
+# Aula prática
 
+# Módulo Express
+
+- Utilização do módulo 'express' para implementação de um servidor HTTP
+
+- Módulo Express:
+  - Módulo que disponibiliza uma *framework web* robusta e extensível
+  - _Routing_
+    - Determina como a aplicação responde a um pedido para um _endpoint_
+    - Registo de rotas/_endpoints_
+      - Método HTTP
+      - _path_
+      - _handler_ - função que é invocada quando há um pedido para a rota registada
+ 
+  - Passagem de parâmetros/dados por:
+    - _route parameters_
+    - query-string
+    - corpo do pedido
+
+  - Acesso ao corpo do pedido HTTP `req.body`
+    - É necessário um _middleware_ para cada `content-type`
+    - _Built-in middlewares_
+      - `express.static` - serve conteúdos estático
+      - `express.json` - _parsing_ de _payloads_ JSON
+      - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
+    - Para outros *content types* são necessários *middlewares* externos
+
+**Recursos**
+
+- [Express](https://expressjs.com)
+
+# Desenho e implementação duma Web API 
+
+- Desenho e documentação duma Web API para gestão de tarefas
+- Swagger
+- Divisão nos módulos
+  - server.js
+  - tasks-web-api.js
+  - tasks-services.js
+  - tasks-db-mem.js
+- Implementação em memória - tasks-db-mem.js
+
+
+# Aula prática
+
+
+# Continuação da implementação da Web API
+
+- Tratamento de erros
+- Introdução de utilizadores
+- Token Authentication
+- Testes Unitários com Promises
+
+# Linguagem HTML
+
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura base de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
+
+# Aula prática
+
+# Handlebars
+
+- npm install hbs
+- Handlebars templates
+  - `view`
+  - `model` 
+  - Instruções de controlo de fluxo na _view handlebars_ : 
+    - `{{#each property-array}} … {{/each}}`
+    - `{{#if }} ...{{else }}`
+  - Integração com Express - ver módulo server.js
+
+- Implementação do módulo tasks-web-ui.js
+
+**Recursos**
+
+[Handlebars](https://github.com/pillarjs/hbs)
+
+# Continuação da aula anterior
+
+- HTML Forms
+ - Content-Type: application/x-www-form-urlencoded
+ - `express.urlencoded` middleware 
+ - Post/Redirect/Get - ver tasks-web-ui.js
+ - Testes de integração
+   - supertest - npm install supertest --save-dev
+   - tasks-api.test.js
+ - Aula Prática
+
+# Aula prática
+
+# Cascading Style Sheets
+
+- `express.static` - serve conteúdos estático
+- _Cascading Style Sheets (CSS)_
+  - Linguagem de apresentação para definir a aparência do conteúdo
+  - CSS: Regra, _Selector_, _Properties_ e _Values_
+  - Sintaxe: `selector { propriedade:valor; ...}`
+  - Seletores simples:
+    - Tipo (elemento): `p`
+    - Classe: `.someClass`
+    - Id: `#someId`
+  - Seletores Combinados
+    - Descendentes: `p span`
+    - Filhos: `p > span`
+- Bootstrap
+- Handlebars - layout.hbs e {{{body}}}
+
+**Recursos**
+
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+- [CSS Selectors](https://www.w3schools.com/cssref/css_selectors.asp)
+- [CSS Properties](https://www.w3schools.com/cssref/)
+- [Bootstrap](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+
+---
+
+# Express Middlewares
+
+- _Middlewares_
+    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    - função com o descritor `(req, resp, next) => void`
+    - Podem realizar as seguintes tarefas:
+      - Executar código
+      - Alterar os objetos `Request` e `Response`
+      - Terminar o pedido (enviando a resposta)
+      - Invocar o _middleware_ seguinte
+
+# Aula Prática
+
+# Aula Prática
+
+# Cookies e Estado de sessão
+
+- _Cookies_
+   - Request header `Cookie`
+   - Response header `Set-Cookie`
+   - Atributos: `Expire`, `path`, etc.
+   - Módulo `cookie-parser`
+   - Exemplo de utilização de cookies - cesto de compras
+
+- Módulo _expressSession_
+   - Exemplo de utilização com o cesto de compras
+
+
+# Módulo Passport
+
+- Passport middlewares
+   - `passport.initialize()`
+   - `passport.session()`
+
+- Functions
+  - login and logout
+  - serialize and deserialize
+
+- Exemplo de uso do passport
+
+# Aula prática
+
+# JavaScript no browser. Document Object Model
+
+- Document Object Model (DOM)
+  - Define a estrutura lógica, forma de acesso e manipulação de documentos.
+  - Obter elementos. `document`: 
+    - `document::getElementById()`, `document::querySelector()` e `document::querySelectorAll()`
+  - `document.body`
+  - Propriedade DOM de manipulação de elementos: 
+    - `innerHtml` -- `String` com conteúdo HTML dos elementos descendentes
+    - `innerText` -- `String` com apenas com o texto (sem HTML) dos elementos descendentes
+ 
+    - Eventos DOM
+
+    ```javascript
+        interface EventTarget: Node {
+            void  addEventListener(String type, EventListener listener);
+        }
+    ```
+
+- Fetch API
+  - Interface assíncrona baseada em Promises para obter recursos da rede
+  - Disponível em todos os web browsers (atuais), através da função global `fetch()` presente no objeto global
+  - Utilização básica:
+
+  ```javascript
+  fetch('http://localhost:8080/tasks')
+    .then(function(response) {
+      return response.json();
+    })
+    .then(function(tasks) {
+      console.log(JSON.stringify(tasks));
+    });
+  ```
+
+- Exemplos na aplicação de tarefas
+  - Remoção duma tarefa 
+  - Alterar uma tarefa
+
+**Recursos**
+
+- [Introduction](https://devdocs.io/dom/document_object_model/introduction)
+- [DOM Events](https://devdocs.io/dom/document_object_model/events)
+
+# Aula prática
 
 
 
