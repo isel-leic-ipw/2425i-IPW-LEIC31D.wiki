@@ -2,6 +2,7 @@
 ### LEIC31D - Inverno de 2024/2025
 Aulas de Introdução à Programação na Web da turma LEIC31D no inverno de 2024/2025
 
+* [Calendário de discussões](https://github.com/isel-leic-pi/PI-2425v-LEIRT51D/wiki/Calendário-de-discussões-PI-e-IPW)
 * [Sumários](Sumários)
 * [Avaliação](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Evaluation)
 * [Bibliografia](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Bibliography)
